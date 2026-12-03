@@ -1,0 +1,12 @@
+{
+  "name": "copperhead-road-hair-preview",
+  "version": "1.0.0",
+  "description": "Salon website preview",
+  "type": "module",
+  "scripts": {
+    "install": "echo 'Dependencies installed'"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
