@@ -25,7 +25,7 @@ document.querySelector('link[rel="icon"]').href = salon.logo;
 document.querySelector('meta[name="description"]').content = salon.heroDescription;
 
 const features = [
-  { headline: salon.heroHeadline, description: salon.heroDescription, image: salon.heroImage, label: "Request an appointment", href: enquiry },
+  { headline: salon.heroHeadline, description: salon.heroDescription, image: salon.heroImage, mobileImage: salon.heroMobileImage, thumbnail: salon.heroThumbnail, label: "Request an appointment", href: enquiry },
   ...salon.heroFeatures
 ];
 
@@ -47,7 +47,10 @@ site.innerHTML = `
   <section class="hero" aria-label="${clean(salon.name)}">
     <div class="hero-visual" aria-hidden="true">
       ${features.map((feature, i) => `<div class="hero-layer${i ? "" : " is-current"}">
-        <img src="${clean(feature.image)}" alt="" width="1536" height="864" fetchpriority="${i ? "low" : "high"}">
+        <picture>
+          ${feature.mobileImage ? `<source media="(max-width: 619px) and (orientation: portrait)" srcset="${clean(feature.mobileImage)}">` : ""}
+          <img src="${clean(feature.image)}" alt="" width="1536" height="864" fetchpriority="${i ? "low" : "high"}">
+        </picture>
       </div>`).join("")}
     </div>
     <div class="hero-content shell">
@@ -69,7 +72,7 @@ site.innerHTML = `
         <button type="button" data-step="-1" aria-label="Previous feature">←</button>
         <div class="hero-previews">
           ${features.map((feature, i) => `<button class="hero-preview" type="button" data-slide="${i}" aria-label="Show ${clean(feature.headline.join(" "))}" aria-current="${i === 0}">
-            <img src="${clean(feature.image)}" alt="" width="64" height="48">
+            <img src="${clean(feature.thumbnail || feature.image)}" alt="" width="64" height="48">
           </button>`).join("")}
         </div>
         <span class="hero-count visually-hidden">1 / ${salon.heroFeatures.length + 1}</span>

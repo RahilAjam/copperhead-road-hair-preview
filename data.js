@@ -1,20 +1,22 @@
 window.SALON = {
   name: "Copperhead Road Hair",
   wordmark: "Copperhead Road",
-  logo: "images/salon-mark.svg",
+  logo: "images/salon-mark.svg?v=2",
   wordmarkDetail: "HAIR STUDIO",
   heroHeadline: ["Hair that feels", "like you."],
   townShort: "Rolleston",
   heroDescription: "Cuts, colour and styling at your local hair salon in Rolleston.",
   heroImage: "images/hero-copper.webp",
+  heroMobileImage: "images/hero-copper-mobile.webp",
+  heroThumbnail: "images/hero-copper-thumb.webp",
   heroPlayback: {
     intervalMs: 6000,
     pause: "Pause slideshow",
     play: "Play slideshow"
   },
   heroFeatures: [
-    { headline: ["A fresh cut.", "A new shape."], description: "Explore cuts and styling for your next visit.", image: "images/hero-bob.webp", label: "View salon services", href: "#services" },
-    { headline: ["Find a look.", "Make it yours."], description: "Bring a reference for your next cut or colour consultation.", image: "images/hero-waves.webp", label: "View the lookbook", href: "#looks" }
+    { headline: ["A fresh cut.", "A new shape."], description: "Explore cuts and styling for your next visit.", image: "images/hero-bob.webp", mobileImage: "images/hero-bob-mobile.webp", thumbnail: "images/hero-bob-thumb.webp", label: "View salon services", href: "#services" },
+    { headline: ["Find a look.", "Make it yours."], description: "Bring a reference for your next cut or colour consultation.", image: "images/hero-waves.webp", mobileImage: "images/hero-waves-mobile.webp", thumbnail: "images/hero-waves-thumb.webp", label: "View the lookbook", href: "#looks" }
   ],
   phone: "+64 3 930 0221",
   localPhone: "03 930 0221",
@@ -34,7 +36,7 @@ window.SALON = {
     profileLabel: "Salon profile on Selwyn Connect",
     enquiryLabel: "Ask about availability",
     enquiryMessage: "Hi {salon}, when is {stylist} available for an appointment?",
-    image: "images/styling-tools.webp",
+    image: "images/styling-tools.webp?v=2",
     imageAlt: "Illustrative still life of hairdressing scissors and an amber comb on a wooden counter",
     profile: "https://www.selwynconnect.co.nz/new-zealand/rolleston/business/copperhead-road-hair-salon"
   },
@@ -85,9 +87,9 @@ window.SALON = {
     { name: "Spray tanning", description: "The salon lists Tuscan Tan spray tans. Call ahead to check availability and ask how to prepare." }
   ],
   looks: [
-    { name: "The blunt bob", description: "A clean, chin-length cut with a straight edge.", consultation: "Show where you’d like the edge to sit. Ask how the shape will fall with your natural parting and texture.", image: "images/blunt-bob.webp", alt: "Dark brunette bob cut to the jawline" },
-    { name: "Face-framing layers", description: "Long layers that soften the shape around the face.", consultation: "Point to where you’d like the shortest layer to start, and mention if you usually tie your hair back.", image: "images/face-framing-layers.webp", alt: "Long chestnut hair with layers framing the face" },
-    { name: "Soft waves", description: "Loose, textured waves with movement through the ends.", consultation: "Tell your stylist how you usually dry your hair and how much time you want to spend styling the waves at home.", image: "images/soft-waves.webp", alt: "Shoulder-length auburn hair styled in loose waves" }
+    { name: "The blunt bob", description: "A clean, chin-length cut with a straight edge.", consultation: "Show where you’d like the edge to sit. Ask how the shape will fall with your natural parting and texture.", image: "images/blunt-bob.webp?v=2", alt: "Dark brunette bob cut to the jawline" },
+    { name: "Face-framing layers", description: "Long layers that soften the shape around the face.", consultation: "Point to where you’d like the shortest layer to start, and mention if you usually tie your hair back.", image: "images/face-framing-layers.webp?v=2", alt: "Long chestnut hair with layers framing the face" },
+    { name: "Soft waves", description: "Loose, textured waves with movement through the ends.", consultation: "Tell your stylist how you usually dry your hair and how much time you want to spend styling the waves at home.", image: "images/soft-waves.webp?v=2", alt: "Shoulder-length auburn hair styled in loose waves" }
   ],
   studioName: "Aether Web Studio",
   contactBar: { label: "Contact the salon", call: "Call", whatsapp: "WhatsApp", email: "Email" },

@@ -1,13 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80">
-  <rect x="1" y="1" width="78" height="78" rx="24" fill="#98452F" stroke="#EFE2CF" stroke-width="2"/>
-  <g fill="#EFE2CF">
-    <path d="M54 15c-5-3-10-4-16-3-16 2-27 16-26 32 1 17 12 26 26 25 6 0 11-3 15-7-5 2-9 3-14 2-11-1-17-10-17-22 0-15 8-26 19-27 5-1 9 1 12 5z"/>
-    <path d="M44 43c6-11 14-21 23-27-3 9-11 18-21 29zM44 43c1-11 3-22 8-31 1 11-2 23-6 33z"/>
-  </g>
-  <g fill="none" stroke="#EFE2CF" stroke-linecap="round" stroke-width="3">
-    <path d="m45 43-7 7m7-7 2 11"/>
-    <ellipse cx="35" cy="53" rx="4.5" ry="5.5" transform="rotate(35 35 53)"/>
-    <ellipse cx="48" cy="58" rx="4.5" ry="5.5" transform="rotate(-10 48 58)"/>
-  </g>
-  <circle cx="45" cy="43" r="1.6" fill="#98452F"/>
+<svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Generated icon" clip-path="url(#clip0_0_1)">
+<g id="copper-tile">
+<path id="Vector" d="M67 0H13C5.8203 0 0 5.8203 0 13V67C0 74.1797 5.8203 80 13 80H67C74.1797 80 80 74.1797 80 67V13C80 5.8203 74.1797 0 67 0Z" fill="#98452F"/>
+</g>
+<g id="calligraphic-c">
+<path id="Vector_2" d="M62.9999 18C56.9999 13 49.9999 11 41.9999 12C24.9999 13 13.9999 25 12.9999 41C11.9999 57 21.9999 68 36.9999 69C46.9999 70 56.9999 66 62.9999 59L58.9999 55C52.9999 61 45.9999 64 38.9999 62C28.9999 60 25.9999 51 26.9999 40C27.9999 28 33.9999 18 42.9999 17C48.9999 16 52.9999 20 51.9999 26L56.9999 28L62.9999 18Z" fill="#EFE2CF"/>
+</g>
+<g id="open-scissors">
+<path id="Vector_3" d="M45 29C46 28 47 29 48 31L61 48L58 50L47 34C46 32 45 30 45 29Z" fill="#EFE2CF"/>
+<path id="Vector_4" d="M65 29C64 28 63 29 62 31L49 48L52 50L63 34C64 32 65 30 65 29Z" fill="#EFE2CF"/>
+<path id="Vector_5" d="M51.1178 52.8C49.8199 55.048 47.372 56.0644 45.6501 55.0703C43.9283 54.0762 43.5846 51.448 44.8824 49.2C46.1803 46.952 48.6283 45.9356 50.3501 46.9297C52.072 47.9238 52.4157 50.552 51.1178 52.8Z" stroke-width="2.5" stroke="#EFE2CF"/>
+<path id="Vector_6" d="M65.1176 49.2C66.4155 51.448 66.0718 54.0762 64.3499 55.0703C62.6281 56.0644 60.1801 55.048 58.8822 52.8C57.5844 50.552 57.9281 47.9238 59.6499 46.9297C61.3718 45.9356 63.8197 46.952 65.1176 49.2Z" stroke-width="2.5" stroke="#EFE2CF"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_1">
+<rect width="80" height="80" fill="white"/>
+</clipPath>
+</defs>
 </svg>
