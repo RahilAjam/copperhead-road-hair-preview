@@ -3,19 +3,18 @@ window.SALON = {
   wordmark: "Copperhead Road",
   logo: "images/salon-mark.svg",
   wordmarkDetail: "HAIR STUDIO",
-  town: "Rolleston, Canterbury",
   heroHeadline: ["Hair that feels", "like you."],
   townShort: "Rolleston",
   heroDescription: "Cuts, colour and styling at your local hair salon in Rolleston.",
-  heroImage: "images/copper-portrait.webp",
+  heroImage: "images/hero-copper.webp",
   heroPlayback: {
     intervalMs: 6000,
     pause: "Pause slideshow",
     play: "Play slideshow"
   },
   heroFeatures: [
-    { headline: ["A fresh cut.", "A new shape."], description: "Explore cuts and styling for your next visit.", image: "images/blunt-bob.webp", label: "View salon services", href: "#services" },
-    { headline: ["Find a look.", "Make it yours."], description: "Bring a reference for your next cut or colour consultation.", image: "images/soft-waves.webp", label: "View the lookbook", href: "#looks" }
+    { headline: ["A fresh cut.", "A new shape."], description: "Explore cuts and styling for your next visit.", image: "images/hero-bob.webp", label: "View salon services", href: "#services" },
+    { headline: ["Find a look.", "Make it yours."], description: "Bring a reference for your next cut or colour consultation.", image: "images/hero-waves.webp", label: "View the lookbook", href: "#looks" }
   ],
   phone: "+64 3 930 0221",
   localPhone: "03 930 0221",

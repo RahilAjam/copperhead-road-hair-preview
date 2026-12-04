@@ -46,13 +46,12 @@ site.innerHTML = `
 <main id="main" tabindex="-1">
   <section class="hero" aria-label="${clean(salon.name)}">
     <div class="hero-visual" aria-hidden="true">
-      ${features.map((feature, i) => `<div class="hero-layer${i ? " portrait-layer" : " is-current"}">
-        <img src="${clean(feature.image)}" alt="" width="1200" height="800" fetchpriority="${i ? "low" : "high"}">
+      ${features.map((feature, i) => `<div class="hero-layer${i ? "" : " is-current"}">
+        <img src="${clean(feature.image)}" alt="" width="1536" height="864" fetchpriority="${i ? "low" : "high"}">
       </div>`).join("")}
     </div>
     <div class="hero-content shell">
       <h1 class="visually-hidden">${clean(salon.name)}</h1>
-      <p class="location">${clean(salon.town)}</p>
       <div class="hero-stack">
         ${features.map((feature, i) => `<div class="hero-feature${i ? "" : " is-current"}"${i ? " inert" : ""}>
           <h2 class="feature-title">${clean(feature.headline[0])}<br><em>${clean(feature.headline[1])}</em></h2>
